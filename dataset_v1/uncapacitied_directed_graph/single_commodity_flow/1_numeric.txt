@@ -1,0 +1,20 @@
+Single-commodity min-cost flow on a directed network with 5 nodes.
+
+Commodity requirement: send 28 units from source 1 to sink 5.
+
+Links (capacity, cost):
+  • 1 → 4: cap = 49, cost = 4
+  • 2 → 3: cap = 47, cost = 3
+  • 2 → 5: cap = 25, cost = 6
+  • 3 → 5: cap = 33, cost = 3
+  • 3 → 1: cap = 15, cost = 1
+  • 4 → 2: cap = 10, cost = 3
+  • 4 → 3: cap = 35, cost = 8
+  • 5 → 3: cap = 22, cost = 9
+  • 5 → 1: cap = 35, cost = 9
+
+Constraints:
+  1) Flow conservation at all intermediate nodes
+  2) Source outflow − inflow = demand; Sink inflow − outflow = demand
+  3) 0 ≤ flow(i→j) ≤ capacity(i→j)
+Objective: minimize Σ cost(i→j) × flow(i→j)

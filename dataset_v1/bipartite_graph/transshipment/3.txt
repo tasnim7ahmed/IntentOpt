@@ -1,0 +1,1 @@
+A content delivery network has 4 streaming sources, 2 relay servers, and 3 viewer networks. Use the diagram to read generation rates (Gbps), requirements (Gbps), and link buffering time (ms) with capacities. Choose routes (possibly multi-hop through relay servers) that satisfy all requirements while minimizing total buffering time.

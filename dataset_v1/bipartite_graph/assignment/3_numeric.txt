@@ -1,0 +1,10 @@
+Context: network association. There are 4 mobile devices and 2 access points. Each mobile device must connect to exactly one access point (servers serve at most one).
+
+Measured connection delay in ms matrix (rows: mobile devices, columns: access points):
+
+Mobile device 1: [ 42,  43]
+Mobile device 2: [ 10,   6]
+Mobile device 3: [ 52,  37]
+Mobile device 4: [ 65,  35]
+
+Goal: choose one connection per mobile device to minimize total connection delay in ms.

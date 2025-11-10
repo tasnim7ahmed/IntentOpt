@@ -1,0 +1,12 @@
+Context: video delivery. We have 1 streaming servers and 1 ISP nodes.
+
+Source capacities:
+  • Streaming server 1: 234 GB
+
+Destination requirements:
+  • Isp node 1: 234 GB
+
+delivery cost per GB matrix (rows: sources, cols: destinations):
+  from streaming server 1: [20]
+
+Goal: minimize total cost while meeting all destination requirements and not exceeding any source capacity.

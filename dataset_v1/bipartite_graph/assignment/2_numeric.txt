@@ -1,0 +1,8 @@
+Context: content delivery. There are 2 video streams and 3 CDN servers. Each video stream must connect to exactly one CDN server (servers serve at most one).
+
+Measured buffering delay in ms matrix (rows: video streams, columns: CDN servers):
+
+Video stream 1: [ 65,  32,   8]
+Video stream 2: [ 23,  72,  47]
+
+Goal: choose one connection per video stream to minimize total buffering delay in ms.

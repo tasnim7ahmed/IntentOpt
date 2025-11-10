@@ -1,0 +1,1 @@
+In a software-defined network of 5 nodes, route from the ingress switch (Node 1) to the egress switch (Node 5). Controller computes a minimum-delay path through the fabric. The diagram shows directed links labeled with per-link switching delay (μs); capacities are irrelevant (single flow).

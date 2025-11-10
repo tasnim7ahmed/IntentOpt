@@ -1,0 +1,12 @@
+Network Maintenance Circuit on 6 sites.
+Plan a closed inspection/maintenance loop: visit each site exactly once and return to the start.
+Edge costs are straight-line (Euclidean) distances between site coordinates. Objective: minimize the
+total loop length (e.g., total truck-roll distance or flight path length).
+
+Site coordinates (x, y):
+1: (211, 772)
+2: (123, 1284)
+3: (1214, 551)
+4: (94, 225)
+5: (1529, 1372)
+6: (1840, 756)

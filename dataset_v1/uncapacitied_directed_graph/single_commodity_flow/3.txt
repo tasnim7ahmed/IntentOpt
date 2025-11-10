@@ -1,0 +1,1 @@
+A communication network with 4 nodes must carry a single traffic class from Node 1 to Node 4. Each directed link has a bandwidth capacity and a per-unit transmission cost. Route exactly 50 units from 1 to 4 while minimizing total cost and respecting all link capacities. Use the diagram to read per-link annotations (cap, cost).

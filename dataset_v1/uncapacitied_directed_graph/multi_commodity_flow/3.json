@@ -1,0 +1,92 @@
+{
+  "type": "multi_commodity_flow",
+  "variant_id": 3,
+  "num_nodes": 3,
+  "num_commodities": 5,
+  "commodities": [
+    {
+      "id": 1,
+      "name": "Web Traffic",
+      "description": "HTTP/HTTPS requests",
+      "source": 3,
+      "destination": 1,
+      "demand": 20,
+      "unit": "Mbps"
+    },
+    {
+      "id": 2,
+      "name": "Video Streaming",
+      "description": "HD video streams",
+      "source": 2,
+      "destination": 3,
+      "demand": 36,
+      "unit": "Mbps"
+    },
+    {
+      "id": 3,
+      "name": "Gaming Traffic",
+      "description": "real-time game data",
+      "source": 2,
+      "destination": 3,
+      "demand": 11,
+      "unit": "Mbps"
+    },
+    {
+      "id": 4,
+      "name": "IoT Data",
+      "description": "sensor data streams",
+      "source": 1,
+      "destination": 2,
+      "demand": 14,
+      "unit": "Mbps"
+    },
+    {
+      "id": 5,
+      "name": "VoIP Calls",
+      "description": "voice calls",
+      "source": 1,
+      "destination": 2,
+      "demand": 20,
+      "unit": "Mbps"
+    }
+  ],
+  "edges": [
+    {
+      "from": 1,
+      "to": 2,
+      "capacity": 162,
+      "cost": 8
+    },
+    {
+      "from": 1,
+      "to": 3,
+      "capacity": 52,
+      "cost": 3
+    },
+    {
+      "from": 2,
+      "to": 1,
+      "capacity": 59,
+      "cost": 10
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "capacity": 57,
+      "cost": 5
+    },
+    {
+      "from": 3,
+      "to": 1,
+      "capacity": 99,
+      "cost": 5
+    },
+    {
+      "from": 3,
+      "to": 2,
+      "capacity": 83,
+      "cost": 1
+    }
+  ],
+  "instruction": ""
+}

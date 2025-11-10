@@ -1,0 +1,25 @@
+Steady-state traffic planning on a directed network with 5 nodes.
+
+Links (u → v : cost / capacity):
+  • 1 → 3: 7 / 57 Mbps
+  • 1 → 4: 7 / 53 Mbps
+  • 1 → 5: 12 / 39 Mbps
+  • 2 → 4: 6 / 47 Mbps
+  • 2 → 1: 5 / 42 Mbps
+  • 2 → 5: 10 / 57 Mbps
+  • 2 → 3: 3 / 31 Mbps
+  • 3 → 5: 6 / 49 Mbps
+  • 3 → 1: 10 / 59 Mbps
+  • 4 → 2: 11 / 20 Mbps
+  • 4 → 3: 12 / 36 Mbps
+  • 5 → 3: 12 / 33 Mbps
+  • 5 → 2: 4 / 15 Mbps
+  • 5 → 4: 2 / 41 Mbps
+  • 5 → 1: 5 / 36 Mbps
+
+Constraints:
+  1) For each node v, total inflow(v) = total outflow(v)  (steady-state balance)
+  2) 0 ≤ rate(u→v) ≤ capacity(u→v) for every directed link
+
+Objective:
+  • Minimize Σ cost(u→v) × rate(u→v)  (total transit cost per unit).

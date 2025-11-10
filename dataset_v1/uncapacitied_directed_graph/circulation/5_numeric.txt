@@ -1,0 +1,12 @@
+Steady-state traffic planning on a directed network with 2 nodes.
+
+Links (u → v : cost / capacity):
+  • 1 → 2: 10 / 19 Mbps
+  • 2 → 1: 10 / 19 Mbps
+
+Constraints:
+  1) For each node v, total inflow(v) = total outflow(v)  (steady-state balance)
+  2) 0 ≤ rate(u→v) ≤ capacity(u→v) for every directed link
+
+Objective:
+  • Minimize Σ cost(u→v) × rate(u→v)  (total link cost per unit).

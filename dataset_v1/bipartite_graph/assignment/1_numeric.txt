@@ -1,0 +1,10 @@
+Context: edge offloading. There are 4 IoT sensors and 3 edge nodes. Each IoT sensor must connect to exactly one edge node (servers serve at most one).
+
+Measured response time in ms matrix (rows: IoT sensors, columns: edge nodes):
+
+Iot sensor 1: [ 19,  16,  10]
+Iot sensor 2: [ 55,  43,  36]
+Iot sensor 3: [ 74,  80,  53]
+Iot sensor 4: [ 33,  41,  61]
+
+Goal: choose one connection per IoT sensor to minimize total response time in ms.

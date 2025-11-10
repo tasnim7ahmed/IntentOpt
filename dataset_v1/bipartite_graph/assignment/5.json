@@ -1,0 +1,26 @@
+{
+  "type": "assignment",
+  "variant_id": 5,
+  "num_clients": 3,
+  "num_servers": 2,
+  "costs": [
+    [
+      76,
+      57
+    ],
+    [
+      6,
+      31
+    ],
+    [
+      53,
+      30
+    ]
+  ],
+  "instruction": "Connect each client to exactly one server while minimizing total latency (ms). Each server can serve at most one client.",
+  "units": "ms",
+  "latency_range": [
+    5,
+    80
+  ]
+}

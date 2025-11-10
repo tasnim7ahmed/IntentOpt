@@ -1,0 +1,13 @@
+Context: edge gateway aggregation. An edge site has several uplinks to different providers. A batch of payloads (files/flows) needs to be transmitted.
+
+Uplinks and budgets:
+  • uplink 1: capacity = 20
+  • uplink 2: capacity = 16
+
+Payloads to schedule (sizes):
+  4, 2, 5, 8, 9, 4, 3, 9
+
+Rules:
+  1) A payload may be scheduled on at most one uplink
+  2) Total size on each uplink cannot exceed its capacity
+  3) Objective: maximize the total scheduled size

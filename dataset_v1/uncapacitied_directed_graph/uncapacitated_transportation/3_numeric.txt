@@ -1,0 +1,16 @@
+Uncapacitated Transportation — minimize replication cost per TB.
+Sources (origin servers):
+  • S1: supply = 123 TB of content
+  • S2: supply = 132 TB of content
+
+Destinations (edge locations):
+  • D1: demand = 205 TB of content
+  • D2: demand = 25 TB of content
+  • D3: demand = 25 TB of content
+
+Cost matrix (per unit):
+       D  1 D  2 D  3
+S  1:    4   10    9
+S  2:   12   11    7
+
+Constraints: meet all supplies/demands (no link capacity limits). Objective: minimize total cost.

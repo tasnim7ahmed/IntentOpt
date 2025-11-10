@@ -1,0 +1,1 @@
+In a content delivery network, traffic is routed from 2 origin servers to 3 edge locations. High-capacity backbone makes bandwidth effectively unlimited for planning. Choose routes to minimize replication cost per TB. The diagram shows sources (left) with supplies and destinations (right) with required loads; edges are labeled with per-unit costs.

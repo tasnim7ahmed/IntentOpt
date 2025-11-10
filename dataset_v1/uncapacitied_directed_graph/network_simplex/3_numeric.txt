@@ -1,0 +1,20 @@
+General (Network Simplex) min-cost flow on 4 nodes.
+Supply nodes (base stations):
+  • Node 4: +131 Mbps
+  • Node 1: +39 Mbps
+
+Demand nodes (mobile devices):
+  • Node 3: -119 Mbps
+  • Node 2: -51 Mbps
+
+Edges (u → v : cost / [lower, upper]):
+  • 1 → 4: 12 / [0, 53] Mbps
+  • 2 → 3: 6 / [0, 53] Mbps
+  • 2 → 4: 13 / [0, 100] Mbps
+  • 2 → 1: 6 / [4, 89] Mbps
+  • 3 → 2: 4 / [2, 62] Mbps
+  • 3 → 1: 17 / [0, 86] Mbps
+  • 4 → 3: 20 / [0, 111] Mbps
+  • 4 → 2: 18 / [0, 94] Mbps
+
+Objective: minimize total cost; Constraints: node balances and edge bounds.

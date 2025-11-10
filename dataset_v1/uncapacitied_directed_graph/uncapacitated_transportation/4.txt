@@ -1,0 +1,1 @@
+In a streaming analytics, traffic is routed from 3 data sources to 4 processing clusters. Elastic streaming stack provides unlimited throughput. Choose routes to minimize processing cost. The diagram shows sources (left) with supplies and destinations (right) with required loads; edges are labeled with per-unit costs.

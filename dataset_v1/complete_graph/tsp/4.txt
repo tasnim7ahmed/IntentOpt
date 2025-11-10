@@ -1,0 +1,2 @@
+Network Maintenance Circuit on 5 sites. Visit each site once and return to start; minimize total
+straight-line tour length. Use the figure to infer distances.

@@ -1,0 +1,15 @@
+Edge Service Placement on a Network.
+You operate 9 access sites (candidate Points of Presence). Activate exactly 4 sites as service hubs.
+Each client site attaches to its nearest active hub. Objective: minimize the total client-to-hub distance
+straight-line (Euclidean) distance, used here as a proxy for access latency.
+
+Site coordinates (x, y):
+1: (939, 531)
+2: (999, 1286)
+3: (649, 1737)
+4: (1860, 93)
+5: (1634, 1730)
+6: (406, 1509)
+7: (649, 398)
+8: (269, 858)
+9: (1815, 784)

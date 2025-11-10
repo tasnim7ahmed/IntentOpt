@@ -1,0 +1,1 @@
+A cloud egress network has 4 cloud servers and 3 regional caches. Use the diagram to read each source capacity (Mbps), each destination requirement (Mbps), and the bandwidth cost per Mbps on every path. Route traffic to satisfy all requirements while minimizing total cost.

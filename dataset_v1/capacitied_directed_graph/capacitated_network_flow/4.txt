@@ -1,0 +1,6 @@
+Capacitated Network Flow — Variant 4
+================================================================================
+
+A IoT data collection network must move sensor data streams from the IoT gateway cluster to the cloud analytics platform. The network consists of directional links with finite per-link throughput and a per-unit transmission cost. Shared infrastructure imposes throughput limits on paths.
+
+Use the network diagram for all exact quantities (required volume, per-link capacities, and costs). Determine a routing plan that respects capacities, maintains flow conservation, and minimizes total cost.

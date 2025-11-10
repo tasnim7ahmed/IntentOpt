@@ -1,0 +1,6 @@
+Lower Upper Bounds Flow — Variant 3
+================================================================================
+
+A cloud service mesh connects multiple microservice instances to several API gateways handling service requests. The network includes links with minimum-throughput requirements (SLA guarantee) and maximum capacities, each incurring a per-unit routing cost. Some virtual links enforce minimum throughput SLAs and maximum rate limits.
+
+Use the diagram for the exact supplies, demands, per-link minimum/maximum bounds, and costs. Find a routing plan that satisfies all endpoint supplies/demands, meets every link’s bounds, preserves flow conservation, and minimizes total cost.

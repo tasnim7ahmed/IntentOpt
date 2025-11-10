@@ -1,0 +1,6 @@
+Capacitated Network Flow — Variant 1
+================================================================================
+
+A cloud data transfer network must move data backup traffic from the primary data center to the disaster recovery site. The network consists of directional links with finite per-link throughput and a per-unit transmission cost. Each network link has maximum throughput limited by fiber capacity.
+
+Use the network diagram for all exact quantities (required volume, per-link capacities, and costs). Determine a routing plan that respects capacities, maintains flow conservation, and minimizes total cost.

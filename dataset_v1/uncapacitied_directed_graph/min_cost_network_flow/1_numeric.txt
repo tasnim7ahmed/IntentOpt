@@ -1,0 +1,12 @@
+Minimum Cost Network Flow on a directed graph with 2 nodes.
+Sources (1 traffic sources):
+  • Node 2: supply = 193 Mbps
+
+Sinks (1 destination networks):
+  • Node 1: demand = 193 Mbps
+
+Edges (u → v : cost / capacity):
+  • 1 → 2: 2 / 99 Mbps
+  • 2 → 1: 7 / 199 Mbps
+
+Objective: minimize total cost; Constraints: capacities and node balances.

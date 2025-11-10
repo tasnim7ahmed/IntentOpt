@@ -1,0 +1,3 @@
+A 5G network slicing must handle multiple types of network traffic simultaneously. A 5G operator implements network slicing for different service types. Each slice serves different applications (IoT, video, critical communications).
+
+The network has 6 nodes connected by directional network slices. Route all traffic types from their sources to destinations while respecting shared slice capacity and minimizing overall resource cost. Use the figure to infer connectivity and per-link annotations.

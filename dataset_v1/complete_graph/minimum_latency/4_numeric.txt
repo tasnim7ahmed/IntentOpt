@@ -1,0 +1,17 @@
+Network Rollout Tour.
+Start at node 1. Visit every site exactly once to push a
+configuration/update so that each site becomes operational upon your arrival. Travel cost between
+sites is the straight-line (Euclidean) distance between their coordinates. Objective: minimize the
+sum of arrival times over all sites (serving many sites early is rewarded).
+
+Site coordinates (x, y):
+1: (314, 1476)
+2: (1892, 1179)
+3: (1617, 626)
+4: (1654, 1392)
+5: (776, 308)
+6: (681, 970)
+7: (1119, 297)
+8: (691, 1803)
+9: (1388, 1119)
+10: (393, 845)

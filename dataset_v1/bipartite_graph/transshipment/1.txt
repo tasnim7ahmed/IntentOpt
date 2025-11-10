@@ -1,0 +1,1 @@
+A routing network has 4 origin servers, 2 core routers, and 2 client networks. Use the diagram to read generation rates (Gbps), requirements (Gbps), and link latency (ms) with capacities. Choose routes (possibly multi-hop through core routers) that satisfy all requirements while minimizing total latency.

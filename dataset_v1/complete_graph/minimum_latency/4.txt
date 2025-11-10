@@ -1,0 +1,2 @@
+Network Rollout Tour from node 1. Visit each site exactly once; travel cost is Euclidean distance.
+Minimize the sum of site arrival times (earlier service across the fleet is better).

@@ -1,0 +1,1 @@
+A content delivery system steers 2 video streams to 3 CDN servers. Each video stream connects to exactly one CDN server; each CDN server serves at most one video stream. Use the network diagram to read the buffering delay in ms on each possible connection and minimize total buffering delay in ms.

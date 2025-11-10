@@ -1,0 +1,1 @@
+In a ISP core network of 5 nodes, traffic originates at the upstream gateway (Node 1) and must be delivered to the downstream gateway (Node 5). Each directed link has a throughput cap (Gbps). Choose link-level throughputs to achieve the highest end-to-end delivery rate while respecting per-link limits and flow conservation. The diagram annotates each link with its capacity.

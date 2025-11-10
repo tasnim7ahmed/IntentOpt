@@ -1,0 +1,17 @@
+Minimum Cost Network Flow on a directed graph with 3 nodes.
+Sources (2 compute clusters):
+  • Node 1: supply = 76 Gbps
+  • Node 2: supply = 136 Gbps
+
+Sinks (1 user regions):
+  • Node 3: demand = 212 Gbps
+
+Edges (u → v : cost / capacity):
+  • 1 → 2: 5 / 48 Gbps
+  • 1 → 3: 7 / 106 Gbps
+  • 2 → 1: 9 / 79 Gbps
+  • 2 → 3: 5 / 131 Gbps
+  • 3 → 1: 4 / 42 Gbps
+  • 3 → 2: 1 / 70 Gbps
+
+Objective: minimize total cost; Constraints: capacities and node balances.

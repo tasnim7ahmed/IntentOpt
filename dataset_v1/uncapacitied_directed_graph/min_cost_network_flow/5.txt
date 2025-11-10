@@ -1,0 +1,1 @@
+A cloud computing network with 3 nodes routes traffic from 2 compute clusters to 1 user regions. Each link has a capacity and a per-unit transmission cost per Gbps. Choose routes that satisfy all supplies/demands while minimizing total cost. The diagram marks sources (+) and sinks (−) and annotates links with cost/capacity.

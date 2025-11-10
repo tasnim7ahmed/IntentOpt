@@ -1,0 +1,32 @@
+Context: content delivery with 4 streaming sources, 2 relay servers, 3 viewer networks.
+
+Source generation rates:
+  • Streaming source 1: 51 Gbps
+  • Streaming source 2: 24 Gbps
+  • Streaming source 3: 40 Gbps
+  • Streaming source 4: 89 Gbps
+
+Destination requirements:
+  • Viewer network 1: 22 Gbps
+  • Viewer network 2: 137 Gbps
+  • Viewer network 3: 45 Gbps
+
+Available links with buffering time (ms) and capacities (Gbps):
+  • S1 → R1: buffering time 35, capacity 51 Gbps
+  • S1 → R2: buffering time 29, capacity 97 Gbps
+  • S2 → R1: buffering time 35, capacity 99 Gbps
+  • S2 → R2: buffering time 18, capacity 75 Gbps
+  • S3 → R1: buffering time 10, capacity 96 Gbps
+  • S3 → R2: buffering time 34, capacity 92 Gbps
+  • S4 → R1: buffering time 5, capacity 69 Gbps
+  • S4 → R2: buffering time 41, capacity 93 Gbps
+  • R1 → D1: buffering time 19, capacity 82 Gbps
+  • R1 → D2: buffering time 24, capacity 96 Gbps
+  • R1 → D3: buffering time 34, capacity 58 Gbps
+  • R2 → D1: buffering time 18, capacity 78 Gbps
+  • R2 → D2: buffering time 27, capacity 75 Gbps
+  • R2 → D3: buffering time 8, capacity 68 Gbps
+  • S1 → D2: buffering time 30, capacity 48 Gbps
+  • S2 → D1: buffering time 25, capacity 30 Gbps
+
+Goal: minimize total network latency while meeting all destination requirements and respecting link capacities.

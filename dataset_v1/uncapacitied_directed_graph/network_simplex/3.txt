@@ -1,0 +1,1 @@
+A mobile network with 4 nodes must route data. Supply nodes inject (+), demand nodes absorb (−), and transit nodes (±0) forward traffic. Edges carry per-unit cost and bounds; some have minimum flow requirements (QoS). Goal: satisfy all node balances at minimum total cost.

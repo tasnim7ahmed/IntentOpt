@@ -1,0 +1,1 @@
+In a cloud inter-region WAN of 4 nodes, traffic originates at the source region (Node 1) and must be delivered to the destination region (Node 4). Each directed link has a bandwidth limit (Gbps). Choose link-level throughputs to achieve the highest end-to-end delivery rate while respecting per-link limits and flow conservation. The diagram annotates each link with its capacity.

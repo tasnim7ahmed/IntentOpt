@@ -1,0 +1,1 @@
+A enterprise network with 3 nodes routes traffic from 2 branch offices to 1 data centers. Each link has a capacity and a per-unit VPN cost per Mbps. Choose routes that satisfy all supplies/demands while minimizing total cost. The diagram marks sources (+) and sinks (−) and annotates links with cost/capacity.

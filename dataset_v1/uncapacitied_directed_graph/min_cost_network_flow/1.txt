@@ -1,0 +1,1 @@
+A telecommunications network with 2 nodes routes traffic from 1 traffic sources to 1 destination networks. Each link has a capacity and a per-unit bandwidth cost per Mbps. Choose routes that satisfy all supplies/demands while minimizing total cost. The diagram marks sources (+) and sinks (−) and annotates links with cost/capacity.

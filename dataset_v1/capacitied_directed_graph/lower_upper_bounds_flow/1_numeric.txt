@@ -1,0 +1,21 @@
+Lower Upper Bounds Flow — Variant 1 (Numeric)
+================================================================================
+
+A software-defined WAN connects 1 branch offices to 1 data centers for business-critical applications. The network has 2 nodes. Some links enforce minimum flow (guaranteed bandwidth); all links have upper capacities.
+
+Sources/supplies (Mbps):
+  • Node 1: 216 Mbps
+
+Destinations/demands (Mbps):
+  • Node 2: 216 Mbps
+
+Link specifications:
+
+Links with minimum (guaranteed bandwidth) and maximum (capacity) bounds (in Mbps):
+  • 1 → 2: min=27, max=216, cost=5
+
+Regular links with maximum capacities (in Mbps):
+  • 2 → 1: cap=21, cost=14
+
+Task: find a minimum-cost feasible flow that satisfies all supplies/demands, respects every link’s lower/upper bounds, and preserves conservation.
+

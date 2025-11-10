@@ -1,0 +1,12 @@
+General (Network Simplex) min-cost flow on 2 nodes.
+Supply nodes (ground stations):
+  • Node 2: +207 Mbps
+
+Demand nodes (user terminals):
+  • Node 1: -207 Mbps
+
+Edges (u → v : cost / [lower, upper]):
+  • 1 → 2: 15 / [0, 113] Mbps
+  • 2 → 1: 12 / [0, 223] Mbps
+
+Objective: minimize total cost; Constraints: node balances and edge bounds.

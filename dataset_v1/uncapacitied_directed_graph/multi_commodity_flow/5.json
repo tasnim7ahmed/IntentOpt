@@ -1,0 +1,152 @@
+{
+  "type": "multi_commodity_flow",
+  "variant_id": 5,
+  "num_nodes": 6,
+  "num_commodities": 5,
+  "commodities": [
+    {
+      "id": 1,
+      "name": "Database Sync",
+      "description": "replication traffic",
+      "source": 3,
+      "destination": 6,
+      "demand": 47,
+      "unit": "Mbps"
+    },
+    {
+      "id": 2,
+      "name": "Gaming Traffic",
+      "description": "real-time game data",
+      "source": 2,
+      "destination": 3,
+      "demand": 13,
+      "unit": "Mbps"
+    },
+    {
+      "id": 3,
+      "name": "Backup Traffic",
+      "description": "backup data streams",
+      "source": 1,
+      "destination": 2,
+      "demand": 76,
+      "unit": "Mbps"
+    },
+    {
+      "id": 4,
+      "name": "Web Traffic",
+      "description": "HTTP/HTTPS requests",
+      "source": 4,
+      "destination": 2,
+      "demand": 19,
+      "unit": "Mbps"
+    },
+    {
+      "id": 5,
+      "name": "File Transfer",
+      "description": "bulk data transfers",
+      "source": 4,
+      "destination": 5,
+      "demand": 48,
+      "unit": "Mbps"
+    }
+  ],
+  "edges": [
+    {
+      "from": 1,
+      "to": 6,
+      "capacity": 146,
+      "cost": 2
+    },
+    {
+      "from": 1,
+      "to": 5,
+      "capacity": 83,
+      "cost": 5
+    },
+    {
+      "from": 1,
+      "to": 2,
+      "capacity": 115,
+      "cost": 4
+    },
+    {
+      "from": 2,
+      "to": 6,
+      "capacity": 34,
+      "cost": 5
+    },
+    {
+      "from": 2,
+      "to": 4,
+      "capacity": 192,
+      "cost": 9
+    },
+    {
+      "from": 3,
+      "to": 5,
+      "capacity": 146,
+      "cost": 1
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "capacity": 95,
+      "cost": 2
+    },
+    {
+      "from": 3,
+      "to": 6,
+      "capacity": 188,
+      "cost": 6
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "capacity": 70,
+      "cost": 9
+    },
+    {
+      "from": 4,
+      "to": 1,
+      "capacity": 44,
+      "cost": 7
+    },
+    {
+      "from": 5,
+      "to": 4,
+      "capacity": 78,
+      "cost": 7
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "capacity": 56,
+      "cost": 4
+    },
+    {
+      "from": 5,
+      "to": 3,
+      "capacity": 86,
+      "cost": 8
+    },
+    {
+      "from": 6,
+      "to": 2,
+      "capacity": 41,
+      "cost": 10
+    },
+    {
+      "from": 6,
+      "to": 4,
+      "capacity": 168,
+      "cost": 1
+    },
+    {
+      "from": 6,
+      "to": 1,
+      "capacity": 45,
+      "cost": 10
+    }
+  ],
+  "instruction": ""
+}

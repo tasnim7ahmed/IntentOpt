@@ -1,0 +1,15 @@
+Shortest Path (uncapacitated). Nodes: 4. Source: 1. Destination: 4.
+Edges (u → v : cost):
+  • 2 → 4 : 21
+  • 1 → 2 : 1
+  • 2 → 1 : 24
+  • 3 → 4 : 17
+  • 4 → 1 : 16
+  • 3 → 1 : 19
+  • 4 → 3 : 6
+  • 4 → 2 : 19
+  • 2 → 3 : 6
+  • 1 → 3 : 11
+
+Total edges listed: 10
+Objective: minimize total path cost; choose exactly one s→t path using available directed edges.

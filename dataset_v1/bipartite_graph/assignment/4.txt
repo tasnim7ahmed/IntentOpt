@@ -1,0 +1,1 @@
+A load balancing system steers 4 client applications to 1 servers. Each client application connects to exactly one server; each server serves at most one client application. Use the network diagram to read the latency in milliseconds on each possible connection and minimize total latency in milliseconds.

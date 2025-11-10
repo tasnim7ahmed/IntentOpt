@@ -1,0 +1,2 @@
+Edge Service Placement on a Network with 7 sites. Activate 3 hubs (data centers/PoPs).
+Each site attaches to its nearest active hub. Minimize total access latency (straight-line distance).

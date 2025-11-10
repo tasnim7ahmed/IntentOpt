@@ -1,0 +1,2 @@
+Backbone design on 7 sites. Build a loop-free network that connects all sites while minimizing the
+sum of straight-line link lengths. Use only the diagram for distances.

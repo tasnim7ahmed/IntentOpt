@@ -1,0 +1,28 @@
+Capacitated Network Flow — Variant 1 (Numeric)
+================================================================================
+
+A cloud data transfer network must transmit 122 Gbps of data backup traffic from the primary data center (Node 1) to the disaster recovery site (Node 4). The network has 4 nodes connected by directional links. Each network link has maximum throughput limited by fiber capacity.
+
+Intermediate nodes forward traffic. Each link has a capacity (in Gbps) and a per-unit cost.
+
+Link specifications (capacity in Gbps, cost per Gbps):
+
+High-capacity backbone links:
+  • 1 → 3: cap=77 Gbps, cost=4
+  • 1 → 2: cap=80 Gbps, cost=2
+  • 1 → 4: cap=75 Gbps, cost=2
+  • 2 → 4: cap=69 Gbps, cost=2
+
+Medium-capacity distribution links:
+  • 2 → 1: cap=33 Gbps, cost=9
+  • 2 → 3: cap=46 Gbps, cost=10
+  • 3 → 2: cap=32 Gbps, cost=12
+  • 3 → 4: cap=49 Gbps, cost=5
+  • 4 → 3: cap=46 Gbps, cost=4
+  • 4 → 2: cap=34 Gbps, cost=14
+
+Lower-capacity edge links:
+  • 4 → 1: cap=26 Gbps, cost=9
+
+Task: route exactly 122 Gbps from Node 1 to Node 4 while (1) respecting link capacities, (2) minimizing total cost, and (3) enforcing flow conservation.
+

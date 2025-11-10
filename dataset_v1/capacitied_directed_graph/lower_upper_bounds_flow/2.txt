@@ -1,0 +1,6 @@
+Lower Upper Bounds Flow — Variant 2
+================================================================================
+
+A telecom backbone connects multiple ingress points to several egress gateways handling priority voice/video traffic. The network includes links with minimum-throughput requirements (QoS reservation) and maximum capacities, each incurring a per-unit routing cost. Certain routes have minimum reservations; all links have maximum throughput constraints.
+
+Use the diagram for the exact supplies, demands, per-link minimum/maximum bounds, and costs. Find a routing plan that satisfies all endpoint supplies/demands, meets every link’s bounds, preserves flow conservation, and minimizes total cost.

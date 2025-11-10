@@ -1,0 +1,21 @@
+General (Network Simplex) min-cost flow on 4 nodes.
+Supply nodes (ingress switches):
+  • Node 3: +180 Mbps
+  • Node 1: +51 Mbps
+
+Demand nodes (egress switches):
+  • Node 2: -41 Mbps
+  • Node 4: -190 Mbps
+
+Edges (u → v : cost / [lower, upper]):
+  • 1 → 4: 1 / [3, 85] Mbps
+  • 1 → 3: 20 / [0, 47] Mbps
+  • 1 → 2: 13 / [0, 54] Mbps
+  • 2 → 4: 12 / [0, 105] Mbps
+  • 2 → 1: 3 / [0, 48] Mbps
+  • 3 → 1: 1 / [4, 117] Mbps
+  • 3 → 2: 4 / [0, 50] Mbps
+  • 3 → 4: 7 / [0, 79] Mbps
+  • 4 → 3: 20 / [0, 77] Mbps
+
+Objective: minimize total cost; Constraints: node balances and edge bounds.

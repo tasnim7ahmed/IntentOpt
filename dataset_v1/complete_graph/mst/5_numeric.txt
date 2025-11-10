@@ -1,0 +1,10 @@
+Loop-Free Backbone Design over 5 network sites.
+Connect all sites with a cycle-free set of links to ensure reachability. Link costs are straight-line
+(Euclidean) distances between sites. Objective: minimize the total cable/fiber length of the backbone.
+
+Site coordinates (x, y):
+1: (1823, 460)
+2: (220, 1298)
+3: (906, 325)
+4: (1903, 1246)
+5: (584, 1265)

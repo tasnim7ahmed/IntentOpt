@@ -1,0 +1,92 @@
+{
+  "type": "multi_commodity_flow",
+  "variant_id": 4,
+  "num_nodes": 4,
+  "num_commodities": 3,
+  "commodities": [
+    {
+      "id": 1,
+      "name": "Web Traffic",
+      "description": "HTTP/HTTPS requests",
+      "source": 3,
+      "destination": 2,
+      "demand": 34,
+      "unit": "Mbps"
+    },
+    {
+      "id": 2,
+      "name": "VoIP Calls",
+      "description": "voice calls",
+      "source": 2,
+      "destination": 1,
+      "demand": 16,
+      "unit": "Mbps"
+    },
+    {
+      "id": 3,
+      "name": "Video Streaming",
+      "description": "HD video streams",
+      "source": 2,
+      "destination": 4,
+      "demand": 36,
+      "unit": "Mbps"
+    }
+  ],
+  "edges": [
+    {
+      "from": 1,
+      "to": 2,
+      "capacity": 34,
+      "cost": 7
+    },
+    {
+      "from": 1,
+      "to": 4,
+      "capacity": 47,
+      "cost": 1
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "capacity": 60,
+      "cost": 6
+    },
+    {
+      "from": 2,
+      "to": 1,
+      "capacity": 44,
+      "cost": 3
+    },
+    {
+      "from": 2,
+      "to": 4,
+      "capacity": 175,
+      "cost": 4
+    },
+    {
+      "from": 3,
+      "to": 2,
+      "capacity": 177,
+      "cost": 9
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "capacity": 106,
+      "cost": 9
+    },
+    {
+      "from": 4,
+      "to": 3,
+      "capacity": 83,
+      "cost": 4
+    },
+    {
+      "from": 4,
+      "to": 1,
+      "capacity": 57,
+      "cost": 1
+    }
+  ],
+  "instruction": ""
+}

@@ -1,0 +1,23 @@
+Minimum Cost Network Flow on a directed graph with 5 nodes.
+Sources (2 media servers):
+  • Node 4: supply = 164 Gbps
+  • Node 3: supply = 82 Gbps
+
+Sinks (2 viewer networks):
+  • Node 5: demand = 151 Gbps
+  • Node 1: demand = 95 Gbps
+
+Transit nodes: 2 (flow conservation)
+
+Edges (u → v : cost / capacity):
+  • 2 → 5: 1 / 89 Gbps
+  • 3 → 1: 5 / 43 Gbps
+  • 3 → 5: 4 / 94 Gbps
+  • 3 → 2: 4 / 60 Gbps
+  • 4 → 2: 14 / 75 Gbps
+  • 4 → 3: 4 / 65 Gbps
+  • 4 → 1: 3 / 90 Gbps
+  • 5 → 3: 5 / 51 Gbps
+  • 5 → 4: 13 / 60 Gbps
+
+Objective: minimize total cost; Constraints: capacities and node balances.

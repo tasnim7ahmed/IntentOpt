@@ -1,0 +1,20 @@
+Context: cloud egress. We have 4 cloud servers and 3 regional caches.
+
+Source capacities:
+  • Cloud server 1: 24 Mbps
+  • Cloud server 2: 41 Mbps
+  • Cloud server 3: 32 Mbps
+  • Cloud server 4: 30 Mbps
+
+Destination requirements:
+  • Regional cache 1: 18 Mbps
+  • Regional cache 2: 93 Mbps
+  • Regional cache 3: 16 Mbps
+
+bandwidth cost per Mbps matrix (rows: sources, cols: destinations):
+  from cloud server 1: [15, 11, 20]
+  from cloud server 2: [13, 12, 2]
+  from cloud server 3: [20, 8, 5]
+  from cloud server 4: [4, 10, 3]
+
+Goal: minimize total cost while meeting all destination requirements and not exceeding any source capacity.

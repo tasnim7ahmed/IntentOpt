@@ -1,0 +1,35 @@
+{
+  "type": "shortest_path_uncapacitated",
+  "variant_id": 3,
+  "num_nodes": 3,
+  "source": 1,
+  "destination": 3,
+  "edges": [
+    [
+      1,
+      2,
+      1
+    ],
+    [
+      2,
+      1,
+      8
+    ],
+    [
+      3,
+      1,
+      1
+    ],
+    [
+      2,
+      3,
+      12
+    ],
+    [
+      3,
+      2,
+      13
+    ]
+  ],
+  "instruction": ""
+}

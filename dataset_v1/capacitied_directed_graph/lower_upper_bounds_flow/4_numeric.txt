@@ -1,0 +1,31 @@
+Lower Upper Bounds Flow — Variant 4 (Numeric)
+================================================================================
+
+A multimedia platform connects 3 content servers to 1 regional CDNs for live streams. The network has 5 nodes. Some links enforce minimum flow (minimum bitrate guarantee); all links have upper capacities.
+
+Sources/supplies (Mbps):
+  • Node 2: 48 Mbps
+  • Node 4: 46 Mbps
+  • Node 5: 61 Mbps
+
+Destinations/demands (Mbps):
+  • Node 1: 155 Mbps
+
+Link specifications:
+
+Links with minimum (minimum bitrate guarantee) and maximum (capacity) bounds (in Mbps):
+  • 4 → 3: min=2, max=37, cost=6
+
+Regular links with maximum capacities (in Mbps):
+  • 1 → 4: cap=41, cost=9
+  • 1 → 2: cap=29, cost=5
+  • 1 → 3: cap=34, cost=15
+  • 2 → 5: cap=48, cost=10
+  • 3 → 4: cap=60, cost=6
+  • 3 → 5: cap=37, cost=7
+  • 4 → 5: cap=30, cost=6
+  • 5 → 1: cap=155, cost=12
+  • 5 → 3: cap=46, cost=11
+
+Task: find a minimum-cost feasible flow that satisfies all supplies/demands, respects every link’s lower/upper bounds, and preserves conservation.
+

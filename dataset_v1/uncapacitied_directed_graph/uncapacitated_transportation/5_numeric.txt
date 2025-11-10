@@ -1,0 +1,19 @@
+Uncapacitated Transportation — minimize processing cost.
+Sources (data sources):
+  • S1: supply = 67 GB/min
+  • S2: supply = 60 GB/min
+  • S3: supply = 255 GB/min
+
+Destinations (processing clusters):
+  • D1: demand = 50 GB/min
+  • D2: demand = 42 GB/min
+  • D3: demand = 237 GB/min
+  • D4: demand = 53 GB/min
+
+Cost matrix (per unit):
+       D  1 D  2 D  3 D  4
+S  1:   13   13    2   11
+S  2:   14   13   22   11
+S  3:   14   13   26    3
+
+Constraints: meet all supplies/demands (no link capacity limits). Objective: minimize total cost.

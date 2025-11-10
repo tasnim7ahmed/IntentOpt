@@ -1,0 +1,59 @@
+{
+  "type": "multi_commodity_flow",
+  "variant_id": 2,
+  "num_nodes": 2,
+  "num_commodities": 4,
+  "commodities": [
+    {
+      "id": 1,
+      "name": "API Calls",
+      "description": "microservice communications",
+      "source": 1,
+      "destination": 2,
+      "demand": 117,
+      "unit": "requests/sec"
+    },
+    {
+      "id": 2,
+      "name": "IoT Data",
+      "description": "sensor data streams",
+      "source": 1,
+      "destination": 2,
+      "demand": 12,
+      "unit": "Mbps"
+    },
+    {
+      "id": 3,
+      "name": "VoIP Calls",
+      "description": "voice calls",
+      "source": 2,
+      "destination": 1,
+      "demand": 24,
+      "unit": "Mbps"
+    },
+    {
+      "id": 4,
+      "name": "Web Traffic",
+      "description": "HTTP/HTTPS requests",
+      "source": 1,
+      "destination": 2,
+      "demand": 19,
+      "unit": "Mbps"
+    }
+  ],
+  "edges": [
+    {
+      "from": 1,
+      "to": 2,
+      "capacity": 176,
+      "cost": 1
+    },
+    {
+      "from": 2,
+      "to": 1,
+      "capacity": 127,
+      "cost": 5
+    }
+  ],
+  "instruction": ""
+}

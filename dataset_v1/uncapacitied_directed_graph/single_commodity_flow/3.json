@@ -1,0 +1,59 @@
+{
+  "type": "single_commodity_flow",
+  "variant_id": 3,
+  "num_nodes": 4,
+  "source": 1,
+  "sink": 4,
+  "demand": 50,
+  "edges": [
+    {
+      "from": 1,
+      "to": 3,
+      "capacity": 19,
+      "cost": 1
+    },
+    {
+      "from": 1,
+      "to": 2,
+      "capacity": 21,
+      "cost": 6
+    },
+    {
+      "from": 1,
+      "to": 4,
+      "capacity": 19,
+      "cost": 6
+    },
+    {
+      "from": 2,
+      "to": 1,
+      "capacity": 29,
+      "cost": 10
+    },
+    {
+      "from": 2,
+      "to": 4,
+      "capacity": 29,
+      "cost": 10
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "capacity": 35,
+      "cost": 2
+    },
+    {
+      "from": 4,
+      "to": 2,
+      "capacity": 24,
+      "cost": 6
+    },
+    {
+      "from": 4,
+      "to": 1,
+      "capacity": 58,
+      "cost": 1
+    }
+  ],
+  "instruction": ""
+}

@@ -1,0 +1,1 @@
+A network association system steers 4 mobile devices to 2 access points. Each mobile device connects to exactly one access point; each access point serves at most one mobile device. Use the network diagram to read the connection delay in ms on each possible connection and minimize total connection delay in ms.

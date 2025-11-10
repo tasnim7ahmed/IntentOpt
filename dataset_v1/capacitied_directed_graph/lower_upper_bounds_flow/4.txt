@@ -1,0 +1,6 @@
+Lower Upper Bounds Flow — Variant 4
+================================================================================
+
+A multimedia platform connects multiple content servers to several regional CDNs handling live streams. The network includes links with minimum-throughput requirements (minimum bitrate guarantee) and maximum capacities, each incurring a per-unit routing cost. Critical paths must maintain minimum flow for quality while respecting capacity limits.
+
+Use the diagram for the exact supplies, demands, per-link minimum/maximum bounds, and costs. Find a routing plan that satisfies all endpoint supplies/demands, meets every link’s bounds, preserves flow conservation, and minimizes total cost.

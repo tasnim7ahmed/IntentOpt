@@ -1,0 +1,19 @@
+{
+  "variant_id": 1,
+  "n_bags": 2,
+  "bag_capacities": [
+    20,
+    16
+  ],
+  "weights": [
+    4,
+    2,
+    5,
+    8,
+    9,
+    4,
+    3,
+    9
+  ],
+  "instruction": "Schedule payloads on uplinks to maximize total transmitted size without exceeding any capacity."
+}

@@ -1,0 +1,1 @@
+A IoT network with 3 nodes routes traffic from 1 sensor clusters to 2 processing centers. Each link has a capacity and a per-unit transmission cost per Mbps. Choose routes that satisfy all supplies/demands while minimizing total cost. The diagram marks sources (+) and sinks (−) and annotates links with cost/capacity.

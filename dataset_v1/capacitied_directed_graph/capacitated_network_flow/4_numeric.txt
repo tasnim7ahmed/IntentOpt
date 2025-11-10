@@ -1,0 +1,30 @@
+Capacitated Network Flow — Variant 4 (Numeric)
+================================================================================
+
+A IoT data collection network must transmit 149 Mbps of sensor data streams from the IoT gateway cluster (Node 1) to the cloud analytics platform (Node 6). The network has 6 nodes connected by directional links. Shared infrastructure imposes throughput limits on paths.
+
+Intermediate nodes forward traffic. Each link has a capacity (in Mbps) and a per-unit cost.
+
+Link specifications (capacity in Mbps, cost per Mbps):
+
+High-capacity backbone links:
+  • 1 → 3: cap=76 Mbps, cost=4
+  • 1 → 2: cap=79 Mbps, cost=7
+  • 1 → 6: cap=72 Mbps, cost=1
+  • 3 → 6: cap=61 Mbps, cost=7
+  • 4 → 6: cap=77 Mbps, cost=1
+  • 5 → 6: cap=53 Mbps, cost=2
+  • 6 → 4: cap=50 Mbps, cost=8
+  • 6 → 5: cap=50 Mbps, cost=10
+
+Medium-capacity distribution links:
+  • 1 → 5: cap=47 Mbps, cost=1
+  • 2 → 1: cap=49 Mbps, cost=5
+  • 3 → 1: cap=31 Mbps, cost=6
+
+Lower-capacity edge links:
+  • 3 → 4: cap=25 Mbps, cost=7
+  • 5 → 1: cap=18 Mbps, cost=14
+
+Task: route exactly 149 Mbps from Node 1 to Node 6 while (1) respecting link capacities, (2) minimizing total cost, and (3) enforcing flow conservation.
+

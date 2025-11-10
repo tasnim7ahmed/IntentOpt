@@ -1,0 +1,6 @@
+Lower Upper Bounds Flow — Variant 1
+================================================================================
+
+A software-defined WAN connects multiple branch offices to several data centers handling business-critical applications. The network includes links with minimum-throughput requirements (guaranteed bandwidth) and maximum capacities, each incurring a per-unit routing cost. Some links require minimum bandwidth for QoS while all links have maximum capacities.
+
+Use the diagram for the exact supplies, demands, per-link minimum/maximum bounds, and costs. Find a routing plan that satisfies all endpoint supplies/demands, meets every link’s bounds, preserves flow conservation, and minimizes total cost.

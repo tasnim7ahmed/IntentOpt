@@ -1,0 +1,10 @@
+Context: load balancing. There are 4 client applications and 1 servers. Each client application must connect to exactly one server (servers serve at most one).
+
+Measured latency in milliseconds matrix (rows: client applications, columns: servers):
+
+Client application 1: [ 16]
+Client application 2: [ 68]
+Client application 3: [ 18]
+Client application 4: [ 20]
+
+Goal: choose one connection per client application to minimize total latency in milliseconds.

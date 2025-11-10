@@ -1,0 +1,23 @@
+Lower Upper Bounds Flow — Variant 2 (Numeric)
+================================================================================
+
+A telecom backbone connects 1 ingress points to 1 egress gateways for priority voice/video traffic. The network has 3 nodes. Some links enforce minimum flow (QoS reservation); all links have upper capacities.
+
+Sources/supplies (Gbps):
+  • Node 3: 187 Gbps
+
+Destinations/demands (Gbps):
+  • Node 1: 187 Gbps
+
+Link specifications:
+
+Regular links with maximum capacities (in Gbps):
+  • 1 → 2: cap=32, cost=5
+  • 1 → 3: cap=36, cost=10
+  • 2 → 1: cap=77, cost=12
+  • 2 → 3: cap=24, cost=9
+  • 3 → 1: cap=123, cost=6
+  • 3 → 2: cap=65, cost=10
+
+Task: find a minimum-cost feasible flow that satisfies all supplies/demands, respects every link’s lower/upper bounds, and preserves conservation.
+

@@ -1,0 +1,36 @@
+A 5G network slicing must handle 5 different types of traffic simultaneously across 6 nodes.
+A 5G operator implements network slicing for different service types. Each slice serves different applications (IoT, video, critical communications).
+
+Traffic types to be routed:
+• Database Sync: Route 47 Mbps of replication traffic from Node 3 to Node 6
+• Gaming Traffic: Route 13 Mbps of real-time game data from Node 2 to Node 3
+• Backup Traffic: Route 76 Mbps of backup data streams from Node 1 to Node 2
+• Web Traffic: Route 19 Mbps of HTTP/HTTPS requests from Node 4 to Node 2
+• File Transfer: Route 48 Mbps of bulk data transfers from Node 4 to Node 5
+
+Total bandwidth demand across all traffic types: 203 units
+
+Link capacities and per-unit costs (shared across traffic types):
+• 1 → 6: capacity = 146, cost = 2
+• 1 → 5: capacity = 83, cost = 5
+• 1 → 2: capacity = 115, cost = 4
+• 2 → 6: capacity = 34, cost = 5
+• 2 → 4: capacity = 192, cost = 9
+• 3 → 5: capacity = 146, cost = 1
+• 3 → 4: capacity = 95, cost = 2
+• 3 → 6: capacity = 188, cost = 6
+• 4 → 5: capacity = 70, cost = 9
+• 4 → 1: capacity = 44, cost = 7
+• 5 → 4: capacity = 78, cost = 7
+• 5 → 6: capacity = 56, cost = 4
+• 5 → 3: capacity = 86, cost = 8
+• 6 → 2: capacity = 41, cost = 10
+• 6 → 4: capacity = 168, cost = 1
+• 6 → 1: capacity = 45, cost = 10
+
+Requirements:
+1) Route all 5 traffic types from their sources to destinations
+2) Respect the shared capacity constraints on all links
+3) Minimize the total resource cost
+4) Ensure flow conservation at intermediate nodes for each traffic type
+

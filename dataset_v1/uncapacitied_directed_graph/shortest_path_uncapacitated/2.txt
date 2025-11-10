@@ -1,0 +1,1 @@
+In a overlay network of 4 nodes, route from the entry point (Node 1) to the exit gateway (Node 4). Virtual links have heterogeneous delays due to underlay paths. The diagram shows directed links labeled with per-link overlay cost; capacities are irrelevant (single flow).

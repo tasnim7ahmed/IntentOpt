@@ -1,0 +1,3 @@
+A Cloud data center network must handle multiple types of network traffic simultaneously. A cloud provider needs to route various application workloads through the data center fabric. Different applications have different bandwidth requirements and priorities.
+
+The network has 4 nodes connected by directional network switches. Route all traffic types from their sources to destinations while respecting shared switching capacity and minimizing overall latency cost. Use the figure to infer connectivity and per-link annotations.

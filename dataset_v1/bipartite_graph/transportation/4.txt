@@ -1,0 +1,1 @@
+A content distribution network has 3 data centers and 2 edge nodes. Use the diagram to read each source capacity (GB), each destination requirement (GB), and the transmission cost per GB on every path. Route traffic to satisfy all requirements while minimizing total cost.

@@ -1,0 +1,1 @@
+In a data center overlay of 4 nodes, traffic originates at the entry leaf (Node 1) and must be delivered to the exit leaf (Node 4). Each directed link has a link cap (Gbps). Choose link-level throughputs to achieve the highest end-to-end delivery rate while respecting per-link limits and flow conservation. The diagram annotates each link with its capacity.

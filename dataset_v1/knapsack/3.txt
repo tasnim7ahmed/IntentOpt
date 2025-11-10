@@ -1,0 +1,5 @@
+In a satellite ground station, Multiple beams offer parallel transmission opportunities. Buffered frames are ready to be sent.
+
+Each uplink has a fixed throughput budget for the current window. You may schedule each payload on at most one uplink. Do not exceed any uplink's budget. Goal: maximize the total transmitted size within this window.
+
+Use the diagram to read per-uplink budgets and per-payload sizes.

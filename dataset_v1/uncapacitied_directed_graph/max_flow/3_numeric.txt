@@ -1,0 +1,22 @@
+End-to-end throughput planning on a directed network with 5 nodes.
+Origin node: 1    Destination node: 5
+
+Link specifications (bandwidth limit (Gbps)):
+  • 1 → 4: 40
+  • 2 → 4: 19
+  • 3 → 4: 47
+  • 3 → 1: 18
+  • 4 → 5: 20
+  • 4 → 1: 33
+  • 5 → 4: 44
+  • 5 → 2: 28
+  • 5 → 1: 41
+
+Constraints:
+  1) For every intermediate node v, total inflow(v) = total outflow(v)
+  2) 0 ≤ flow(u→v) ≤ capacity(u→v) for every directed link
+
+Objective:
+  • Maximize the total traffic delivered from the origin to the destination.
+
+Note: Tune per-link rates to maximize end-to-end delivery.

@@ -1,0 +1,1 @@
+A video delivery network has 2 streaming servers and 1 ISP nodes. Use the diagram to read each source capacity (GB), each destination requirement (GB), and the delivery cost per GB on every path. Route traffic to satisfy all requirements while minimizing total cost.

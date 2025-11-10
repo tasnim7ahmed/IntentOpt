@@ -1,0 +1,1 @@
+In a data center network of 3 nodes, route from the source host (Node 1) to the destination host (Node 3). Leaf–spine topology with varying per-hop delays. The diagram shows directed links labeled with per-link latency; capacities are irrelevant (single flow).

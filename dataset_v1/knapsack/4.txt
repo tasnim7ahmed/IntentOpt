@@ -1,0 +1,5 @@
+In a branch WAN egress, A branch router exposes multiple egress links with traffic shaping. Pending transfers with different sizes await dispatch.
+
+Each uplink has a fixed throughput budget for the current window. You may schedule each payload on at most one uplink. Do not exceed any uplink's budget. Goal: maximize the total transmitted size within this window.
+
+Use the diagram to read per-uplink budgets and per-payload sizes.

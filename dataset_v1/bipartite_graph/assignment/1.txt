@@ -1,0 +1,1 @@
+A edge offloading system steers 4 IoT sensors to 3 edge nodes. Each IoT sensor connects to exactly one edge node; each edge node serves at most one IoT sensor. Use the network diagram to read the response time in ms on each possible connection and minimize total response time in ms.

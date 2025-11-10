@@ -1,0 +1,28 @@
+Capacitated Network Flow — Variant 2 (Numeric)
+================================================================================
+
+A enterprise VPN network must transmit 153 Mbps of corporate traffic from the HQ data center (Node 1) to the branch gateway (Node 4). The network has 4 nodes connected by directional links. Encrypted tunnels and access links have capacity constraints.
+
+Intermediate nodes forward traffic. Each link has a capacity (in Mbps) and a per-unit cost.
+
+Link specifications (capacity in Mbps, cost per Mbps):
+
+High-capacity backbone links:
+  • 1 → 2: cap=66 Mbps, cost=3
+  • 2 → 4: cap=68 Mbps, cost=4
+  • 3 → 4: cap=59 Mbps, cost=6
+  • 4 → 2: cap=50 Mbps, cost=8
+
+Medium-capacity distribution links:
+  • 1 → 3: cap=49 Mbps, cost=6
+  • 1 → 4: cap=46 Mbps, cost=3
+  • 2 → 1: cap=31 Mbps, cost=7
+  • 3 → 2: cap=30 Mbps, cost=15
+  • 4 → 3: cap=34 Mbps, cost=10
+
+Lower-capacity edge links:
+  • 3 → 1: cap=24 Mbps, cost=13
+  • 4 → 1: cap=16 Mbps, cost=11
+
+Task: route exactly 153 Mbps from Node 1 to Node 4 while (1) respecting link capacities, (2) minimizing total cost, and (3) enforcing flow conservation.
+

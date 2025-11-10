@@ -1,0 +1,99 @@
+{
+  "type": "transshipment",
+  "variant_id": 1,
+  "num_sources": 4,
+  "num_destinations": 2,
+  "num_transship": 2,
+  "supplies": [
+    45,
+    49,
+    22,
+    42
+  ],
+  "demands": [
+    92,
+    66
+  ],
+  "edges": [
+    [
+      "S1",
+      "R1",
+      26,
+      53
+    ],
+    [
+      "S1",
+      "R2",
+      5,
+      83
+    ],
+    [
+      "S2",
+      "R1",
+      28,
+      93
+    ],
+    [
+      "S2",
+      "R2",
+      16,
+      59
+    ],
+    [
+      "S3",
+      "R1",
+      46,
+      56
+    ],
+    [
+      "S3",
+      "R2",
+      3,
+      94
+    ],
+    [
+      "S4",
+      "R1",
+      17,
+      73
+    ],
+    [
+      "S4",
+      "R2",
+      34,
+      97
+    ],
+    [
+      "R1",
+      "D1",
+      16,
+      98
+    ],
+    [
+      "R1",
+      "D2",
+      19,
+      56
+    ],
+    [
+      "R2",
+      "D1",
+      33,
+      85
+    ],
+    [
+      "R2",
+      "D2",
+      35,
+      78
+    ],
+    [
+      "S2",
+      "D2",
+      51,
+      35
+    ]
+  ],
+  "instruction": "Route traffic via intermediate routers to satisfy all demands with minimum latency (ms)",
+  "units": "ms"
+}

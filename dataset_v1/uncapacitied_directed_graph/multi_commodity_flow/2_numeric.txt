@@ -1,0 +1,21 @@
+A Cloud data center network must handle 4 different types of traffic simultaneously across 2 nodes.
+A cloud provider needs to route various application workloads through the data center fabric. Different applications have different bandwidth requirements and priorities.
+
+Traffic types to be routed:
+• API Calls: Route 117 requests/sec of microservice communications from Node 1 to Node 2
+• IoT Data: Route 12 Mbps of sensor data streams from Node 1 to Node 2
+• VoIP Calls: Route 24 Mbps of voice calls from Node 2 to Node 1
+• Web Traffic: Route 19 Mbps of HTTP/HTTPS requests from Node 1 to Node 2
+
+Total bandwidth demand across all traffic types: 172 units
+
+Link capacities and per-unit costs (shared across traffic types):
+• 1 → 2: capacity = 176, cost = 1
+• 2 → 1: capacity = 127, cost = 5
+
+Requirements:
+1) Route all 4 traffic types from their sources to destinations
+2) Respect the shared capacity constraints on all links
+3) Minimize the total resource cost
+4) Ensure flow conservation at intermediate nodes for each traffic type
+

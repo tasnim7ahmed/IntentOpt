@@ -1,0 +1,17 @@
+Context: content distribution. We have 3 data centers and 2 edge nodes.
+
+Source capacities:
+  • Data center 1: 51 GB
+  • Data center 2: 71 GB
+  • Data center 3: 173 GB
+
+Destination requirements:
+  • Edge node 1: 102 GB
+  • Edge node 2: 193 GB
+
+transmission cost per GB matrix (rows: sources, cols: destinations):
+  from data center 1: [12, 5]
+  from data center 2: [17, 20]
+  from data center 3: [3, 12]
+
+Goal: minimize total cost while meeting all destination requirements and not exceeding any source capacity.

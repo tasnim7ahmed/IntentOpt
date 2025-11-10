@@ -1,0 +1,21 @@
+{
+  "type": "transportation",
+  "variant_id": 5,
+  "num_sources": 1,
+  "num_destinations": 1,
+  "supplies": [
+    234
+  ],
+  "demands": [
+    234
+  ],
+  "costs": [
+    [
+      20
+    ]
+  ],
+  "costs_dict": {
+    "1,1": 20
+  },
+  "instruction": "Distribute data from sources to edges to meet all demands with minimum transmission cost"
+}

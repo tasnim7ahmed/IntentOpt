@@ -1,0 +1,6 @@
+Capacitated Network Flow — Variant 3
+================================================================================
+
+A enterprise VPN network must move corporate traffic from the HQ data center to the branch gateway. The network consists of directional links with finite per-link throughput and a per-unit transmission cost. Encrypted tunnels and access links have capacity constraints.
+
+Use the network diagram for all exact quantities (required volume, per-link capacities, and costs). Determine a routing plan that respects capacities, maintains flow conservation, and minimizes total cost.

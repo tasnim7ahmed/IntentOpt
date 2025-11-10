@@ -1,0 +1,32 @@
+{
+  "type": "min_cost_network_flow",
+  "variant_id": 1,
+  "num_nodes": 2,
+  "sources": [
+    2
+  ],
+  "sinks": [
+    1
+  ],
+  "supplies": {
+    "2": 193
+  },
+  "demands": {
+    "1": 193
+  },
+  "edges": [
+    [
+      1,
+      2,
+      2,
+      99
+    ],
+    [
+      2,
+      1,
+      7,
+      199
+    ]
+  ],
+  "instruction": ""
+}

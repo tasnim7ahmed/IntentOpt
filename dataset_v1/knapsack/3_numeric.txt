@@ -1,0 +1,12 @@
+Context: satellite ground station. Multiple beams offer parallel transmission opportunities. Buffered frames are ready to be sent.
+
+Uplinks and budgets:
+  • uplink 1: capacity = 24
+
+Payloads to schedule (sizes):
+  3, 4, 4, 8, 3, 2, 6, 1, 4, 2
+
+Rules:
+  1) A payload may be scheduled on at most one uplink
+  2) Total size on each uplink cannot exceed its capacity
+  3) Objective: maximize the total scheduled size

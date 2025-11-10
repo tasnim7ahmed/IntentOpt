@@ -1,0 +1,36 @@
+Context: routing with 4 origin servers, 3 core routers, 2 client networks.
+
+Source generation rates:
+  • Origin server 1: 26 Gbps
+  • Origin server 2: 73 Gbps
+  • Origin server 3: 27 Gbps
+  • Origin server 4: 46 Gbps
+
+Destination requirements:
+  • Client network 1: 116 Gbps
+  • Client network 2: 56 Gbps
+
+Available links with latency (ms) and capacities (Gbps):
+  • S1 → R1: latency 38, capacity 83 Gbps
+  • S1 → R2: latency 44, capacity 74 Gbps
+  • S1 → R3: latency 24, capacity 85 Gbps
+  • S2 → R1: latency 18, capacity 60 Gbps
+  • S2 → R2: latency 21, capacity 66 Gbps
+  • S2 → R3: latency 17, capacity 98 Gbps
+  • S3 → R1: latency 13, capacity 97 Gbps
+  • S3 → R2: latency 14, capacity 99 Gbps
+  • S3 → R3: latency 8, capacity 95 Gbps
+  • S4 → R1: latency 21, capacity 99 Gbps
+  • S4 → R2: latency 4, capacity 61 Gbps
+  • S4 → R3: latency 6, capacity 84 Gbps
+  • R1 → D1: latency 14, capacity 77 Gbps
+  • R1 → D2: latency 22, capacity 94 Gbps
+  • R2 → D1: latency 18, capacity 81 Gbps
+  • R2 → D2: latency 50, capacity 82 Gbps
+  • R3 → D1: latency 45, capacity 69 Gbps
+  • R3 → D2: latency 21, capacity 81 Gbps
+  • S1 → D1: latency 8, capacity 34 Gbps
+  • S1 → D2: latency 40, capacity 60 Gbps
+  • S2 → D2: latency 21, capacity 50 Gbps
+
+Goal: minimize total network latency while meeting all destination requirements and respecting link capacities.

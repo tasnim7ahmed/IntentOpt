@@ -1,0 +1,13 @@
+Context: branch WAN egress. A branch router exposes multiple egress links with traffic shaping. Pending transfers with different sizes await dispatch.
+
+Uplinks and budgets:
+  • uplink 1: capacity = 22
+  • uplink 2: capacity = 23
+
+Payloads to schedule (sizes):
+  6, 9, 7, 6, 1, 9, 7, 4, 1, 7
+
+Rules:
+  1) A payload may be scheduled on at most one uplink
+  2) Total size on each uplink cannot exceed its capacity
+  3) Objective: maximize the total scheduled size

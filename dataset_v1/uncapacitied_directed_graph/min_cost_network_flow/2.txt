@@ -1,0 +1,1 @@
+A streaming platform with 5 nodes routes traffic from 2 media servers to 2 viewer networks. Each link has a capacity and a per-unit delivery cost per Gbps. Choose routes that satisfy all supplies/demands while minimizing total cost. The diagram marks sources (+) and sinks (−) and annotates links with cost/capacity.

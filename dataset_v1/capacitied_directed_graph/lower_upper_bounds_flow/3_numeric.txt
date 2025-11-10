@@ -1,0 +1,32 @@
+Lower Upper Bounds Flow — Variant 3 (Numeric)
+================================================================================
+
+A cloud service mesh connects 2 microservice instances to 2 API gateways for service requests. The network has 4 nodes. Some links enforce minimum flow (SLA guarantee); all links have upper capacities.
+
+Sources/supplies (requests/sec):
+  • Node 4: 43 requests/sec
+  • Node 1: 146 requests/sec
+
+Destinations/demands (requests/sec):
+  • Node 2: 121 requests/sec
+  • Node 3: 68 requests/sec
+
+Link specifications:
+
+Links with minimum (SLA guarantee) and maximum (capacity) bounds (in requests/sec):
+  • 1 → 2: min=33, max=43, cost=10
+  • 1 → 3: min=25, max=63, cost=14
+  • 4 → 3: min=30, max=58, cost=14
+
+Regular links with maximum capacities (in requests/sec):
+  • 1 → 4: cap=40, cost=6
+  • 2 → 4: cap=39, cost=15
+  • 2 → 1: cap=37, cost=15
+  • 2 → 3: cap=47, cost=14
+  • 3 → 2: cap=38, cost=11
+  • 3 → 1: cap=40, cost=14
+  • 4 → 1: cap=31, cost=7
+  • 4 → 2: cap=53, cost=7
+
+Task: find a minimum-cost feasible flow that satisfies all supplies/demands, respects every link’s lower/upper bounds, and preserves conservation.
+

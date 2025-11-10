@@ -1,0 +1,24 @@
+General (Network Simplex) min-cost flow on 5 nodes.
+Supply nodes (top-of-rack switches):
+  • Node 4: +110 Gbps
+  • Node 5: +112 Gbps
+
+Demand nodes (servers):
+  • Node 2: -59 Gbps
+  • Node 3: -163 Gbps
+
+Transit nodes (spine switches): Node 1 (flow in = flow out)
+
+Edges (u → v : cost / [lower, upper]):
+  • 1 → 4: 15 / [0, 138] Gbps
+  • 2 → 3: 1 / [1, 178] Gbps
+  • 2 → 1: 7 / [0, 97] Gbps
+  • 2 → 4: 18 / [3, 49] Gbps
+  • 3 → 2: 20 / [0, 45] Gbps
+  • 3 → 5: 19 / [0, 109] Gbps
+  • 3 → 1: 2 / [0, 72] Gbps
+  • 4 → 1: 5 / [0, 105] Gbps
+  • 4 → 2: 1 / [0, 233] Gbps
+  • 5 → 1: 8 / [1, 122] Gbps
+
+Objective: minimize total cost; Constraints: node balances and edge bounds.

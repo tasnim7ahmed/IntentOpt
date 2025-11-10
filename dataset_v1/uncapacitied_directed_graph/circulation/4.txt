@@ -1,0 +1,1 @@
+A directed satellite relay mesh with 5 nodes carries steady-state telemetry streams. Each link has a capacity and a link cost per unit. Choose nonnegative link rates so that, at every node, total inbound equals total outbound (steady state). Minimize the overall transmission cost. The diagram annotates each link with cost and capacity.
